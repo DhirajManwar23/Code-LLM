@@ -131,19 +131,7 @@ npm start
 5. Open in browser
 http://localhost:3000
 
-💬 Interview Notes
 
-This project emphasizes:
-
-Clear system design
-
-Responsible AI usage
-
-Handling real-world API constraints (quota limits, model deprecations)
-
-Simplicity over overengineering
-
-The system is intentionally designed to be provider-agnostic, allowing quick migration between LLM providers with minimal code changes.
 
 👤 Author
 
