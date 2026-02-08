@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Code Explainer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI Code Explainer</h1>
+
+    <label for="language">Language</label>
+    <select id="language">
+      <option value="JavaScript">JavaScript</option>
+      <option value="Python">Python</option>
+    </select>
+
+    <label for="code">Code</label>
+    <textarea id="code" placeholder="Paste your code here..."></textarea>
+
+    <button onclick="explain()">Explain Code</button>
+
+    <h2>Explanation</h2>
+    <div id="result"></div>
+
+    <h2>History</h2>
+    <ul id="history"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
